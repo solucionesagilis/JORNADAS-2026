@@ -1,0 +1,152 @@
+[
+  {
+    "id": "m01",
+    "matchDate": "2026-12-12T15:15:00Z",
+    "awayTeam": "Rayo Vallecano",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Villarreal",
+    "status": "scheduled"
+  },
+  {
+    "id": "m02",
+    "matchDate": "2026-12-12T17:30:00Z",
+    "awayTeam": "Barcelona",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Málaga",
+    "status": "scheduled"
+  },
+  {
+    "id": "m03",
+    "matchDate": "2026-12-12T20:00:00Z",
+    "awayTeam": "Racing de Santander",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Real Betis",
+    "status": "scheduled"
+  },
+  {
+    "id": "m04",
+    "matchDate": "2026-12-13T13:00:00Z",
+    "awayTeam": "Valencia",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Atlético de Madrid",
+    "status": "scheduled"
+  },
+  {
+    "id": "m05",
+    "matchDate": "2026-12-13T15:15:00Z",
+    "awayTeam": "Athletic Club",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Deportivo",
+    "status": "scheduled"
+  },
+  {
+    "id": "m06",
+    "matchDate": "2026-12-13T17:30:00Z",
+    "awayTeam": "Getafe",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Real Sociedad",
+    "status": "scheduled"
+  },
+  {
+    "id": "m07",
+    "matchDate": "2026-12-13T20:00:00Z",
+    "awayTeam": "Osasuna",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Real Madrid",
+    "status": "scheduled"
+  },
+  {
+    "id": "m08",
+    "matchDate": "2026-12-14T20:00:00Z",
+    "awayTeam": "Celta",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Espanyol",
+    "status": "scheduled"
+  },
+  {
+    "id": "m09",
+    "matchDate": "2026-12-12T15:15:00Z",
+    "awayTeam": "Sabadell",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Cádiz",
+    "status": "scheduled"
+  },
+  {
+    "id": "m10",
+    "matchDate": "2026-12-12T17:30:00Z",
+    "awayTeam": "Real Sociedad B",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Real Oviedo",
+    "status": "scheduled"
+  },
+  {
+    "id": "m11",
+    "matchDate": "2026-12-12T20:00:00Z",
+    "awayTeam": "Celta Fortuna",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Las Palmas",
+    "status": "scheduled"
+  },
+  {
+    "id": "m12",
+    "matchDate": "2026-12-13T13:00:00Z",
+    "awayTeam": "Sporting de Gijón",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Eibar",
+    "status": "scheduled"
+  },
+  {
+    "id": "m13",
+    "matchDate": "2026-12-13T15:15:00Z",
+    "awayTeam": "Girona",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Granada",
+    "status": "scheduled"
+  },
+  {
+    "id": "m14",
+    "matchDate": "2026-12-13T17:30:00Z",
+    "awayTeam": "Castellón",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Córdoba",
+    "status": "scheduled"
+  },
+  {
+    "id": "m15",
+    "matchDate": "2026-12-13T17:30:00Z",
+    "awayTeam": "Tenerife",
+    "matchday": 19,
+    "result": null,
+    "apiMatchId": 0,
+    "homeTeam": "Valladolid",
+    "status": "scheduled"
+  }
+]
