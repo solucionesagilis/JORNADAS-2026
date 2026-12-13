@@ -4,7 +4,7 @@
     "matchDate": "2026-12-12T15:15:00Z",
     "awayTeam": "Rayo Vallecano",
     "matchday": 19,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Villarreal",
     "status": "scheduled"
@@ -14,7 +14,7 @@
     "matchDate": "2026-12-12T17:30:00Z",
     "awayTeam": "Barcelona",
     "matchday": 19,
-    "result": null,
+    "result": "2",
     "apiMatchId": 0,
     "homeTeam": "Málaga",
     "status": "scheduled"
@@ -24,7 +24,7 @@
     "matchDate": "2026-12-12T20:00:00Z",
     "awayTeam": "Racing de Santander",
     "matchday": 19,
-    "result": null,
+    "result": "X",
     "apiMatchId": 0,
     "homeTeam": "Real Betis",
     "status": "scheduled"
@@ -84,7 +84,7 @@
     "matchDate": "2026-12-12T15:15:00Z",
     "awayTeam": "Sabadell",
     "matchday": 19,
-    "result": null,
+    "result": "X",
     "apiMatchId": 0,
     "homeTeam": "Cádiz",
     "status": "scheduled"
@@ -94,7 +94,7 @@
     "matchDate": "2026-12-12T17:30:00Z",
     "awayTeam": "Real Sociedad B",
     "matchday": 19,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Real Oviedo",
     "status": "scheduled"
@@ -104,7 +104,7 @@
     "matchDate": "2026-12-12T20:00:00Z",
     "awayTeam": "Celta Fortuna",
     "matchday": 19,
-    "result": null,
+    "result": "X",
     "apiMatchId": 0,
     "homeTeam": "Las Palmas",
     "status": "scheduled"
