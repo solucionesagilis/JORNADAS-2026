@@ -34,7 +34,7 @@
     "matchDate": "2026-12-13T13:00:00Z",
     "awayTeam": "Valencia",
     "matchday": 19,
-    "result": null,
+    "result": "X",
     "apiMatchId": 0,
     "homeTeam": "Atlético de Madrid",
     "status": "scheduled"
@@ -44,7 +44,7 @@
     "matchDate": "2026-12-13T15:15:00Z",
     "awayTeam": "Athletic Club",
     "matchday": 19,
-    "result": null,
+    "result": "X",
     "apiMatchId": 0,
     "homeTeam": "Deportivo",
     "status": "scheduled"
@@ -54,7 +54,7 @@
     "matchDate": "2026-12-13T17:30:00Z",
     "awayTeam": "Getafe",
     "matchday": 19,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Real Sociedad",
     "status": "scheduled"
@@ -64,7 +64,7 @@
     "matchDate": "2026-12-13T20:00:00Z",
     "awayTeam": "Osasuna",
     "matchday": 19,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Real Madrid",
     "status": "scheduled"
@@ -74,7 +74,7 @@
     "matchDate": "2026-12-14T20:00:00Z",
     "awayTeam": "Celta",
     "matchday": 19,
-    "result": null,
+    "result": "X",
     "apiMatchId": 0,
     "homeTeam": "Espanyol",
     "status": "scheduled"
@@ -114,7 +114,7 @@
     "matchDate": "2026-12-13T13:00:00Z",
     "awayTeam": "Sporting de Gijón",
     "matchday": 19,
-    "result": null,
+    "result": "X",
     "apiMatchId": 0,
     "homeTeam": "Eibar",
     "status": "scheduled"
@@ -124,7 +124,7 @@
     "matchDate": "2026-12-13T15:15:00Z",
     "awayTeam": "Girona",
     "matchday": 19,
-    "result": null,
+    "result": "X",
     "apiMatchId": 0,
     "homeTeam": "Granada",
     "status": "scheduled"
@@ -134,7 +134,7 @@
     "matchDate": "2026-12-13T17:30:00Z",
     "awayTeam": "Castellón",
     "matchday": 19,
-    "result": null,
+    "result": "2",
     "apiMatchId": 0,
     "homeTeam": "Córdoba",
     "status": "scheduled"
@@ -144,7 +144,7 @@
     "matchDate": "2026-12-13T17:30:00Z",
     "awayTeam": "Tenerife",
     "matchday": 19,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Valladolid",
     "status": "scheduled"
