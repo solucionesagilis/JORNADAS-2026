@@ -4,7 +4,7 @@
     "matchDate": "2026-12-19T15:15:00Z",
     "awayTeam": "Espanyol",
     "matchday": 20,
-    "result": null,
+    "result": "2",
     "apiMatchId": 0,
     "homeTeam": "Valencia",
     "status": "scheduled"
@@ -14,7 +14,7 @@
     "matchDate": "2026-12-19T17:30:00Z",
     "awayTeam": "Villarreal",
     "matchday": 20,
-    "result": null,
+    "result": "2",
     "apiMatchId": 0,
     "homeTeam": "Osasuna",
     "status": "scheduled"
@@ -24,7 +24,7 @@
     "matchDate": "2026-12-19T20:00:00Z",
     "awayTeam": "Real Sociedad",
     "matchday": 20,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Barcelona",
     "status": "scheduled"
@@ -34,7 +34,7 @@
     "matchDate": "2026-12-20T13:00:00Z",
     "awayTeam": "Málaga",
     "matchday": 20,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Rayo Vallecano",
     "status": "scheduled"
@@ -44,7 +44,7 @@
     "matchDate": "2026-12-20T15:15:00Z",
     "awayTeam": "Atlético de Madrid",
     "matchday": 20,
-    "result": null,
+    "result": "2",
     "apiMatchId": 0,
     "homeTeam": "Celta",
     "status": "scheduled"
@@ -54,7 +54,7 @@
     "matchDate": "2026-12-20T17:30:00Z",
     "awayTeam": "Levante",
     "matchday": 20,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Getafe",
     "status": "scheduled"
@@ -64,7 +64,7 @@
     "matchDate": "2026-12-20T20:00:00Z",
     "awayTeam": "Real Madrid",
     "matchday": 20,
-    "result": null,
+    "result": "2",
     "apiMatchId": 0,
     "homeTeam": "Deportivo",
     "status": "scheduled"
@@ -74,7 +74,7 @@
     "matchDate": "2026-12-21T20:00:00Z",
     "awayTeam": "Real Betis",
     "matchday": 20,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Athletic Club",
     "status": "scheduled"
@@ -84,7 +84,7 @@
     "matchDate": "2026-12-19T15:15:00Z",
     "awayTeam": "Eibar",
     "matchday": 20,
-    "result": null,
+    "result": "2",
     "apiMatchId": 0,
     "homeTeam": "AD Ceuta FC",
     "status": "scheduled"
@@ -94,7 +94,7 @@
     "matchDate": "2026-12-19T17:30:00Z",
     "awayTeam": "Córdoba CF",
     "matchday": 20,
-    "result": null,
+    "result": "X",
     "apiMatchId": 0,
     "homeTeam": "Real Sociedad B",
     "status": "scheduled"
@@ -104,7 +104,7 @@
     "matchDate": "2026-12-19T17:30:00Z",
     "awayTeam": "Girona",
     "matchday": 20,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Burgos",
     "status": "scheduled"
@@ -114,7 +114,7 @@
     "matchDate": "2026-12-19T20:00:00Z",
     "awayTeam": "Real Valladolid",
     "matchday": 20,
-    "result": null,
+    "result": "2",
     "apiMatchId": 0,
     "homeTeam": "Almería",
     "status": "scheduled"
@@ -124,7 +124,7 @@
     "matchDate": "2026-12-20T15:15:00Z",
     "awayTeam": "Real Oviedo",
     "matchday": 20,
-    "result": null,
+    "result": "X",
     "apiMatchId": 0,
     "homeTeam": "Tenerife",
     "status": "scheduled"
@@ -134,7 +134,7 @@
     "matchDate": "2026-12-20T17:30:00Z",
     "awayTeam": "Cádiz",
     "matchday": 20,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "FC Andorra",
     "status": "scheduled"
@@ -144,7 +144,7 @@
     "matchDate": "2026-12-20T17:30:00Z",
     "awayTeam": "Leganés",
     "matchday": 20,
-    "result": null,
+    "result": "1",
     "apiMatchId": 0,
     "homeTeam": "Real Sporting",
     "status": "scheduled"
